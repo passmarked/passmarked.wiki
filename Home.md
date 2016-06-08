@@ -4,7 +4,27 @@ Passmarked is a suite of tests that can be run against any page/website to ident
 
 The `passmarked` terminal client is intended for use by developers to integrate into their workflow / CI Servers but also integrate into their own application that might need to test websites and provide realtime feedback.
 
+## Installing
+
+To install use *NPM*:
+
+```bash
+npm install -g passmarked
+```
+
+Test if installed correctly by running:
+
+```bash
+passmarked version
+```
+
 ## API Methods
+
+The module is also usable as NPM module by NodeJS by requiring as a library:
+
+```javascript
+var passmarked = require('passmarked');
+```
 
 ### [Authentication](https://github.com/passmarked/passmarked/wiki/authentication)
 
