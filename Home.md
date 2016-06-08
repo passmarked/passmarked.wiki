@@ -10,23 +10,23 @@ The `passmarked` terminal client is intended for use by developers to integrate 
 
 Details on authentication to the API, what you need and where to get it from.
 
-### [createReport](https://github.com/passmarked/passmarked/wiki/passmarked.createReport)
+### [createReport](https://github.com/passmarked/passmarked/wiki/createReport)
 
 Details on starting and monitoring a report on our platform using the `passmarked` API.
 
-### [getReport](https://github.com/passmarked/passmarked/wiki/passmarked.getReport)
+### [getReport](https://github.com/passmarked/passmarked/wiki/getReport)
 
 Details to download a historical report from our datastore.
 
-### [getWebsites](https://github.com/passmarked/passmarked/wiki/passmarked.getWebsites)
+### [getWebsites](https://github.com/passmarked/passmarked/wiki/getWebsites)
 
 Details on how to retrieve a list of registered websites that can be crawled by the configured token.
 
-### [getProfile](https://github.com/passmarked/passmarked/wiki/passmarked.getProfile)
+### [getProfile](https://github.com/passmarked/passmarked/wiki/getProfile)
 
 Details on returning information of the user's profile
 
-### [getBalance](https://github.com/passmarked/passmarked/wiki/passmarked.getBalance)
+### [getBalance](https://github.com/passmarked/passmarked/wiki/getBalance)
 
 Returns the current balance of credits that the token has access to.
 
