@@ -6,7 +6,7 @@ The `passmarked` terminal client is intended for use by developers to integrate 
 
 ## Installing
 
-To install use *NPM*:
+To install from [NPM](https://www.npmjs.com/package/passmarked):
 
 ```bash
 npm install -g passmarked
@@ -17,6 +17,8 @@ Test if installed correctly by running:
 ```bash
 passmarked version
 ```
+
+See [www.npmjs.com/package/passmarked](https://www.npmjs.com/package/passmarked) for the module information page.
 
 ## API Methods
 
