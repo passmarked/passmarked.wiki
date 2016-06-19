@@ -1,4 +1,25 @@
-Reports can be run, in realtime, on the [Passmarked](http://passmarked.com) platform. These reports can be run through the CLI client but also directly from code as such:
+Reports can be run, in realtime, on the [Passmarked](http://passmarked.com) platform. These reports can be run through the CLI client but also directly from code. 
+
+# Reference
+
+The `passmarked.create` takes a few parameters which can be used to control what is run and how:
+
+* url - Is required and must point to the fully qualified URL of the page/website to be tested. In a single page report this will be treated as the target for the system. If the report will be recursive, the url specified both the registered website to use and the starting location of the crawl. Crawls that have filters such a custom starting point will not be shown on the live dashboard.
+* token - The token to authenticate with the [Passmarked](http://passmarked.com) API.
+* recursive - Boolean, if true the registered website will be used and a crawl started.
+* limit - The number of pages to limit a recursive run to. This is great when users want to test smaller batches of pages.
+* bail - If specified the system will stop crawling once it hits the specified level of issue found.
+* patterns - A array of regex patterns that the crawler will use to check if a web page should be crawled.
+
+## Realtime / Websockets
+
+When running a single page report or a website-wide report, websockets are created for realtime updates. These websockets are connected to `ws://passmarked.com`, which provides live data.
+
+We can't see a big problem with firewalls in this case, but thought it worth noting for the developer documentation.
+
+## Quick samples.
+
+To run a single page:
 
 ```javascript
 var passmarked = require('passmarked');
