@@ -52,6 +52,10 @@ Details on returning information of the user's profile
 
 Returns the current balance of credits that the token has access to.
 
+### [run](https://github.com/passmarked/passmarked/wiki/run)
+
+The method that will run our local open source tests.
+
 ## License
 
 Copyright 2016 Passmarked Inc
