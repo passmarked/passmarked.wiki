@@ -1,5 +1,3 @@
-# Passmarked Wiki
-
 [Passmarked](http://passmarked.com) is a suite of tests that can be run against any page/website to identify issues with parity to most online tools like PageSpeed,Dareboost and SSL Labs in one package.
 
 The `passmarked` terminal client is intended for use by developers to integrate into their workflow / CI Servers but also integrate into their own application that might need to test websites and provide realtime feedback.
