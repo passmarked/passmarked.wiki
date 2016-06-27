@@ -22,6 +22,14 @@ We can't see a big problem with firewalls in this case, but thought it worth not
 
 To run a single page:
 
+API:
+
+```bash
+curl -X POST --data "url=<url>&token=<token>" https://api.passmarked.com/v1/reports
+```
+
+Module:
+
 ```javascript
 var passmarked = require('passmarked');
 
