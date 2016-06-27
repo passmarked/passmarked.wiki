@@ -1,4 +1,4 @@
-Reports can be run, in realtime, on the [Passmarked](http://passmarked.com) platform. These reports can be run through the CLI client or by talking to the [Passmared API](https://api.passmarked.com)
+Reports can be run, in realtime, on the [Passmarked](http://passmarked.com) platform. These reports can be run through the CLI client or by talking to the [Passmared API](https://api.passmarked.com).
 
 # Reference
 
