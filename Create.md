@@ -55,13 +55,13 @@ var report = passmarked.createReport({
   patterns:    [] // optional
 
 });
-report.on('done', function(err, data) {
+report.on('done', function(result) {
   
   console.log('Final Score: ' + result.getScore());
   console.dir(result.toJSON());
 
 });
-report.on('update', function() {
+report.on('update', function(state) {
   
   /**
   * If recursive this can be used
@@ -70,27 +70,27 @@ report.on('update', function() {
   console.log(
     
     'Checking Page ' + 
-    result.countPendingTests() + 
+    state.countPendingTests() + 
     "/" +
-    result.countTests()
+    state.countTests()
   
   );
 
   /**
   * Or simply show a status according to report
   **/
-  if(page.getStatus() === 'PENDING') {
-    console.log('Found ' + page.getURL());
-  } else if(page.getStatus() === 'RUNNING') {
-    console.log('Fetching ' + page.getURL());
-  } else if(page.getStatus() === 'TESTING') {
-    console.log('Testing ' + page.getURL());
-  } else if(page.getStatus === 'DONE') {
+  if(state.getStatus() === 'PENDING') {
+    console.log('Found ' + state.getURL());
+  } else if(state.getStatus() === 'RUNNING') {
+    console.log('Fetching ' + state.getURL());
+  } else if(state.getStatus() === 'TESTING') {
+    console.log('Testing ' + state.getURL());
+  } else if(state.getStatus === 'DONE') {
     console.log('Finished ' + page.getURL());
   }
 
 });
-report.on('page', function(err, page) {
+report.on('page', function(page) {
 
   /**
   * When running a recursive report this
