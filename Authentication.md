@@ -26,4 +26,4 @@ Every token is allowed the following actions:
 
 ## Token Expiration
 
-Due to the limited nature of tokens, they will never expire. The idea is to keep it as simple as possible as the tokens will be used in integrations.
+Due to the limited nature of tokens, they will never expire. The idea is to keep it as simple as possible  integrations easy.
