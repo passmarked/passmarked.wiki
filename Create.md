@@ -1,6 +1,11 @@
 Reports can be run, in realtime, on the [Passmarked](http://passmarked.com) platform. These reports can be run through the CLI client or by talking to the [Passmarked API](https://api.passmarked.com).
 
-# Reference
+* [Parameters](#parameters)
+* [Realtime Updates](#parameters)
+* [Starting a single page report](#quick) from the [API](#quick), [Terminal](#quick) or [NPM Module](#quick)
+* [Starting a recursive report over a site](#quick) from the [API](#quick), [Terminal](#quick) or [NPM Module](#quick)
+
+# Parameters
 
 The `passmarked.create` takes a few parameters which can be used to control what is run and how:
 
