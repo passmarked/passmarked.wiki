@@ -47,18 +47,17 @@ var passmarked = require('passmarked');
 // create and run a report, waiting for it to finish
 var report = passmarked.createReport({
 
-  url:     'http://example.com',
-  token:   '<token>',
-  recursive:   [true/false],
-  limit:       [50/null],
-  bail:        [true/false],
-  patterns:    []
+  url:     'http://example.com', // required
+  token:   '<token>', // required
+  recursive:   [true|false], // optional
+  limit:       [50|null], // optional
+  bail:        [true|false], // optional
+  patterns:    [] // optional
 
 });
 report.on('done', function(err, data) {
-
-  var result = this.getResult();
-  console.log('done with a score of ' + result.getScore());
+  
+  console.log('Final Score: ' + result.getScore());
   console.dir(result.toJSON());
 
 });
