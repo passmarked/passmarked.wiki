@@ -1,5 +1,7 @@
 This document detail how authentication works with the [Passmarked](http://passmarked.com) API. The service itself is open to everyone with users only having to login to run bigger number of tests and a crawl of an entire website.
 
+## Tokens
+
 To authenticate with the API a token is used, these tokens never expire and have a limited scope. Tokens for the API can be created for various "levels":
 
 * User - The token will represent a user and all websites they own
