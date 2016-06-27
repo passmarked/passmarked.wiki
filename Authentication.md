@@ -16,9 +16,7 @@ To create a token all apps can head over to `https://passmarked/grant` where the
 
 ## Permissions
 
-Tokens are allowed to only do a certain amount of actions, the rest will need to happen on [passmarked.com](https://passmarked.com).
-
-The following actions are allowed:
+Every token is allowed the following actions:
 
 * Run a report using the credits from the user/team account.
 * Start a crawl on a registered website.
