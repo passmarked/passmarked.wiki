@@ -2,6 +2,8 @@
 
 The `passmarked` terminal client is intended for use by developers to integrate into their workflow / CI Servers but also integrate into their own application that might need to test websites and provide realtime feedback.
 
+For those on the war path the direct API is also provided to allow anyone to integrate from any language at [api.passmarked.com](https://api.passmarked.com).
+
 ## Installing
 
 To install from [NPM](https://www.npmjs.com/package/passmarked):
