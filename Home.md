@@ -30,29 +30,25 @@ var passmarked = require('passmarked');
 
 Details on authentication to the API, what you need and where to get it from.
 
-### [createReport](https://github.com/passmarked/passmarked/wiki/createReport)
+### [create](https://github.com/passmarked/passmarked/wiki/create)
 
 Details on starting and monitoring a report on our platform using the `passmarked` API.
 
-### [getReport](https://github.com/passmarked/passmarked/wiki/getReport)
+### [get](https://github.com/passmarked/passmarked/wiki/get)
 
 Details to download a historical report from our datastore.
 
-### [getWebsites](https://github.com/passmarked/passmarked/wiki/getWebsites)
+### [websites](https://github.com/passmarked/passmarked/wiki/websites)
 
 Details on how to retrieve a list of registered websites that can be crawled by the configured token.
 
-### [getProfile](https://github.com/passmarked/passmarked/wiki/getProfile)
+### [whoami](https://github.com/passmarked/passmarked/wiki/whoami)
 
 Details on returning information of the user's profile
 
-### [getBalance](https://github.com/passmarked/passmarked/wiki/getBalance)
+### [balance](https://github.com/passmarked/passmarked/wiki/balance)
 
-Returns the current balance of credits that the token has access to.
-
-### [run](https://github.com/passmarked/passmarked/wiki/run)
-
-The method that will run our local open source tests.
+Returns the current balance of credits that the token has access to
 
 ## License
 
