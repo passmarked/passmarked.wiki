@@ -24,6 +24,7 @@ The following actions are allowed:
 * Start a crawl on a registered website.
 * List registered websites
 * Get the current profile (user/team/website).
+* Get the balance of available credits for the user/team.
 
 ## Token Expiration
 
