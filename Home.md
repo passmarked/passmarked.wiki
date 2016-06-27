@@ -20,7 +20,7 @@ passmarked version
 
 See [www.npmjs.com/package/passmarked](https://www.npmjs.com/package/passmarked) for the module information page.
 
-## API Methods
+## Spec
 
 The module is also usable as NPM module by NodeJS by requiring as a library:
 
@@ -28,7 +28,7 @@ The module is also usable as NPM module by NodeJS by requiring as a library:
 var passmarked = require('passmarked');
 ```
 
-### [Authentication](https://github.com/passmarked/passmarked/wiki/authentication)
+### [authentication](https://github.com/passmarked/passmarked/wiki/authentication)
 
 Details on authentication to the API, what you need and where to get it from.
 
