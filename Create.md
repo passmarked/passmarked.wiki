@@ -47,8 +47,8 @@ var passmarked = require('passmarked');
 // create and run a report, waiting for it to finish
 var report = passmarked.createReport({
 
-  url:     'http://example.com', // required
-  token:   '<token>', // required
+  url:         'http://example.com', // required
+  token:       '<token>', // required
   recursive:   [true|false], // optional
   limit:       [50|null], // optional
   bail:        [true|false], // optional
