@@ -28,6 +28,8 @@ We can't see a big problem with firewalls in this case, but thought it worth not
 curl -X POST --data "url=<url>&token=<token>" https://api.passmarked.com/v1/reports
 ```
 
+> Note using the API directly means to receive realtime results the client will need to register over WebSockets or perform polling with `https://api.passmarked.com/v1/reports/<report-uid>` (Adding `?min=true` will return a summarised version for faster responses).
+
 #### PASSMARKED CLI:
 
 ```bash
