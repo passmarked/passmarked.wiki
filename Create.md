@@ -1,4 +1,4 @@
-Reports can be run, in realtime, on the [Passmarked](http://passmarked.com) platform. These reports can be run through the CLI client or by talking to the [Passmared API](https://api.passmarked.com).
+Reports can be run, in realtime, on the [Passmarked](http://passmarked.com) platform. These reports can be run through the CLI client or by talking to the [Passmarked API](https://api.passmarked.com).
 
 # Reference
 
@@ -20,15 +20,21 @@ We can't see a big problem with firewalls in this case, but thought it worth not
 
 ## Quick samples.
 
-To run a single page:
+### Single Page
 
-API:
+#### CURL:
 
 ```bash
 curl -X POST --data "url=<url>&token=<token>" https://api.passmarked.com/v1/reports
 ```
 
-Module:
+#### PASSMARKED CLI:
+
+```bash
+passmarked io.co.za
+```
+
+#### NPM Module
 
 ```javascript
 var passmarked = require('passmarked');
