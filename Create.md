@@ -23,11 +23,9 @@ When running a single page report or a website-wide report, websockets are creat
 
 We can't see a big problem with firewalls in this case, but thought it worth noting for the developer documentation.
 
-## Quick samples.
+## Samples
 
-### Single Page
-
-#### CURL
+### CURL
 
 ```bash
 curl -X POST --data "url=<url>&token=<token>" https://api.passmarked.com/v1/reports
@@ -35,13 +33,13 @@ curl -X POST --data "url=<url>&token=<token>" https://api.passmarked.com/v1/repo
 
 > Note using the API directly means to receive realtime results the client will need to register over WebSockets or perform polling with `https://api.passmarked.com/v1/reports/<report-uid>` (Adding `?min=true` will return a summarised version for faster responses).
 
-#### PASSMARKED CLI:
+### Terminal:
 
 ```bash
-passmarked io.co.za
+passmarked [-r|--recursive] [--limit 50] example.com
 ```
 
-#### NPM Module
+### NPM Module
 
 ```javascript
 var passmarked = require('passmarked');
@@ -50,7 +48,11 @@ var passmarked = require('passmarked');
 var report = passmarked.createReport({
 
   url:     'http://example.com',
-  token:   '<token>'
+  token:   '<token>',
+  recursive:   [true/false],
+  limit:       [50/null],
+  bail:        [true/false],
+  patterns:    []
 
 });
 report.on('done', function(err, data) {
@@ -61,9 +63,49 @@ report.on('done', function(err, data) {
 
 });
 report.on('update', function() {
+  
+  /**
+  * If recursive this can be used
+  * to show progress of crawl.
+  **/
+  console.log(
+    
+    'Checking Page ' + 
+    result.countPendingTests() + 
+    "/" +
+    result.countTests()
+  
+  );
 
-  var result = this.getResult();
-  console.log(result.countPendingTests() + "/" + result.countTests());
+  /**
+  * Or simply show a status according to report
+  **/
+  if(page.getStatus() === 'PENDING') {
+    console.log('Found ' + page.getURL());
+  } else if(page.getStatus() === 'RUNNING') {
+    console.log('Fetching ' + page.getURL());
+  } else if(page.getStatus() === 'TESTING') {
+    console.log('Testing ' + page.getURL());
+  } else if(page.getStatus === 'DONE') {
+    console.log('Finished ' + page.getURL());
+  }
+
+});
+report.on('page', function(err, page) {
+
+  /**
+  * When running a recursive report this
+  * event will be fire when a page is found/updates.
+  **/
+  if(page.getStatus() === 'PENDING') {
+    console.log('Found ' + page.getURL());
+  } else if(page.getStatus() === 'RUNNING') {
+    console.log('Fetching ' + page.getURL());
+  } else if(page.getStatus() === 'TESTING') {
+    console.log('Testing ' + page.getURL());
+  } else if(page.getStatus === 'DONE') {
+    console.log('Finished ' + page.getURL());
+  }
 
 });
 report.start(function(err) {
@@ -80,53 +122,4 @@ report.start(function(err) {
   }
 
 });
-```
-
-which will run a single page with full details to use. Full websites can also be crawled directly from code by running a "recursive" report:
-
-```javascript
-// create and run a report, waiting for it to finish
-var report = passmarked.createReport({
-
-  url:         'http://example.com',
-  token:       '<token>',
-  recursive:   true,
-  limit:       50,
-  bail:        true,
-  patterns:    [  ]
-
-});
-report.on('done', function(err) {
-
-  var result = this.getResult();
-  console.log('done with a score of ' + result.getScore() + ' after going through ' + result.countPages() + ' pages');
-  console.dir(result.toJSON());
-
-});
-report.on('page', function(err, page) {
-
-  console.log('Processed page - ' + page.getURL() + ' score ' + page.getScore());
-
-});
-report.on('update', function(err) {
-
-  var result = this.getResult();
-  console.log('pages ' + result.countProcessedPages() + '/' + result.countPages());
-
-});
-report.start(function(err, crawl) {
-
-  if(err) {
-
-    console.log('problem starting the recursive report');
-    console.error(err);
-
-  } else {
-
-    console.log('crawl started');
-
-  }
-
-});
-
 ```
