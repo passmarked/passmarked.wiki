@@ -1,5 +1,0 @@
-# Passmarked Wiki
-
-## API Methods
-
-
