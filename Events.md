@@ -20,6 +20,16 @@ To unsubscribe from a key without closing the connection, the following can be s
 { "action": "remove", "key": "report123123123" }
 ```
 
+# Listen to all recursive reports for a website
+
+When new reports are run the current connection will not pick up the new report sessions, each website has a secret which can be used to listen for data:
+
+```json
+{ "key": "website<secret>" }
+```
+
+Which will provide only the **session** event to notify users of new reports that are running and provide navigation to them.
+
 # Events per Type
 
 Depending on the type of report the events will vary to not clog up the pipes:
