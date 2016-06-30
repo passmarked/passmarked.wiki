@@ -1,4 +1,4 @@
-[Passmarked](http://passmarked.com) sends realtime information about the current page/site being checked this allows dashboards to shown in realtime while testing pages and entire websites.
+[Passmarked](http://passmarked.com) sends realtime information about the current page/site being checked this allows dashboards to be shown in realtime while testing pages and entire websites.
 
 # Subscribe
 
