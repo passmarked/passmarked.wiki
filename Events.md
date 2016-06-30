@@ -322,7 +322,7 @@ Reports that run across a entire website emits the following event for any updat
       "text":   [
     
         "<html>",
-        "  <head>,
+        "  <head>",
         "    <title>test</title",
         "    <meta name="description" content="">"
         
