@@ -30,8 +30,7 @@ Reports that run across a entire website emits the following event for any updat
 ```
 {
   "event":      "session",
-  "session":    "<uid-of-session>",
-  "websiteid":  "<id-of-registered-website>",
+  "uid":        "<uid-of-session>",
   "item":       {
     
       /**
@@ -115,7 +114,23 @@ Reports that run across a entire website emits the following event for any updat
       /**
       * Count of notices found
       **/
-     "notices": 1
+     "notices": 1,
+     /**
+     * Array of summarised tests that took place
+     **/
+     "tests": [
+     
+       {
+         "key": "network",
+         "category": "performance",
+         "count": 4,
+         "criticals": 1,
+         "errors": 1,
+         "warnings": 1,
+         "notices": 1,
+       }
+     
+     ]
 
   }
 }
@@ -128,8 +143,7 @@ Reports that run across a entire website emits the following event for any updat
 ```
 {
   "event":      "session",
-  "session":    "<uid-of-session>",
-  "websiteid":  "<id-of-registered-website>",
+  "uid":        "<uid-of-[session|page]>",
   "item":       {
     
       /**
@@ -208,10 +222,10 @@ Reports that run across a entire website emits the following event for any updat
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
-```
+```json
 {
   "event":      "test",
-  "uid":        "<uid-of-page-report>",
+  "uid":        "<uid-of-[session|page]>",
   "item":       {
     
     "key": "network",
@@ -220,7 +234,8 @@ Reports that run across a entire website emits the following event for any updat
     "criticals": 1,
     "errors": 1,
     "warnings": 1,
-    "notices": 1,
+    "notices": 1
+    
   }  
 }
 ```
@@ -229,10 +244,10 @@ Reports that run across a entire website emits the following event for any updat
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
-```
+```json
 {
   "event":      "issue",
-  "session":    "<uid-of-session>",
+  "uid":        "<uid-of-session>",
   "websiteid":  "<id-of-registered-website>",
   "item":       {
     
@@ -283,6 +298,22 @@ Reports that run across a entire website emits the following event for any updat
 
 ```
 {
-  "event": "page"
+  "event":      "occurrence",
+  "uid":        "<uid-of-session>",
+  "item" : {
+  
+    message:    occurrence.message || rule.message,
+    uid:        rule.uid,
+    test:       sections[1],
+    category:   sections[0],
+    reportuid:  report.uid,
+    reportid:   report.id,
+    testid:     test.id,
+    crawlid:    report.crawlid,
+    domain:     report.domain,
+    type:       test.type,
+    url:        report.url
+
+  }
 }
 ```
