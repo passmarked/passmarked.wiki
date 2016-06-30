@@ -27,7 +27,7 @@ Single page reports check only a single page and differ a bit on the information
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
-```
+```javascript
 {
   "event":      "session",
   "uid":        "<uid-of-session>",
@@ -140,7 +140,7 @@ Reports that run across a entire website emits the following event for any updat
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
-```
+```javascript
 {
   "event":      "session",
   "uid":        "<uid-of-[session|page]>",
@@ -222,7 +222,7 @@ Reports that run across a entire website emits the following event for any updat
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
-```json
+```javascript
 {
   "event":      "test",
   "uid":        "<uid-of-[session|page]>",
@@ -244,7 +244,7 @@ Reports that run across a entire website emits the following event for any updat
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
-```json
+```javascript
 {
   "event":      "issue",
   "uid":        "<uid-of-session>",
@@ -255,6 +255,10 @@ Reports that run across a entire website emits the following event for any updat
       * User friendly message of issue here
       **/
       "message": "User friendly message here",
+      /**
+      * Type
+      **/
+      "type": "notice|warning|error|critical",
       /**
       * Spotlight information for important issues
       **/
@@ -296,23 +300,20 @@ Reports that run across a entire website emits the following event for any updat
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
-```
+```javascript
 {
   "event":      "occurrence",
   "uid":        "<uid-of-session>",
   "item" : {
   
-    message:    occurrence.message || rule.message,
-    uid:        rule.uid,
-    test:       sections[1],
-    category:   sections[0],
-    reportuid:  report.uid,
-    reportid:   report.id,
-    testid:     test.id,
-    crawlid:    report.crawlid,
-    domain:     report.domain,
-    type:       test.type,
-    url:        report.url
+    message:     "Information $ the data $ like $",
+    uid:         "<uid-of-rule>",
+    test:        "network",
+    category:    "performance",
+    page:        "<uid-of-page>",
+    url:         "<url-of-page>",
+    identifiers: [ "about", "found", "<html>" ],
+    tools:       [ 'urlopener' ]
 
   }
 }
