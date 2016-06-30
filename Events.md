@@ -309,6 +309,7 @@ Reports that run across a entire website emits the following event for any updat
     message:     "Information $ the data $ like $",
     uid:         "<uid-of-rule>",
     test:        "network",
+    file:        "<url-of-file-this-was-found>",
     category:    "performance",
     page:        "<uid-of-page>",
     url:         "<url-of-page>",
