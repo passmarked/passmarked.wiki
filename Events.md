@@ -210,7 +210,18 @@ Reports that run across a entire website emits the following event for any updat
 
 ```
 {
-  "event": "page"
+  "event":      "test",
+  "uid":        "<uid-of-page-report>",
+  "item":       {
+    
+    "key": "network",
+    "category": "performance",
+    "count": 4,
+    "criticals": 1,
+    "errors": 1,
+    "warnings": 1,
+    "notices": 1,
+  }  
 }
 ```
 
@@ -220,7 +231,49 @@ Reports that run across a entire website emits the following event for any updat
 
 ```
 {
-  "event": "page"
+  "event":      "issue",
+  "session":    "<uid-of-session>",
+  "websiteid":  "<id-of-registered-website>",
+  "item":       {
+    
+      /**
+      * User friendly message of issue here
+      **/
+      "message": "User friendly message here",
+      /**
+      * Spotlight information for important issues
+      **/
+      "spotlight": "User friendly message here",
+      /**
+      * Number of pages this happens occurs on
+      **/
+     "pages": 4,
+      /**
+      * Impact of the rule out of a 100, 100 being very bad
+      **/
+     "weight": 4,
+      /**
+      * Total number of occurrences of issues found
+      **/
+     "count": 4,
+      /**
+      * Count of critical found
+      **/
+     "criticals": 1,
+      /**
+      * Count of errors found
+      **/
+     "errors": 1,
+      /**
+      * Count of warnings found
+      **/
+     "warnings": 1,
+      /**
+      * Count of notices found
+      **/
+     "notices": 1
+
+  }
 }
 ```
 
