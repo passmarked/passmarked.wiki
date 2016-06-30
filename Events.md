@@ -33,7 +33,11 @@ Reports that run across a entire website emits the following event for any updat
   "session":    "<uid-of-session>",
   "websiteid":  "<id-of-registered-website>",
   "item":       {
-
+    
+      /**
+      * UID of the page
+      **/
+      "uid": "<UID-HERE>",
       /**
       * Current status of the report
       **/
@@ -123,7 +127,80 @@ Reports that run across a entire website emits the following event for any updat
 
 ```
 {
-  "event": "page"
+  "event":      "session",
+  "session":    "<uid-of-session>",
+  "websiteid":  "<id-of-registered-website>",
+  "item":       {
+    
+      /**
+      * UID of the page
+      **/
+      "uid": "<UID-HERE>",
+      /**
+      * Current status of the report will only be 
+      * sent on done for recursive reports
+      **/
+      "status": "pending|running|testing|done",
+      /**
+      * Result of the crawl
+      **/
+      "result": "success|origin|timeout|notfound|auth|invalid|failed|expired",
+      /**
+      * Score of recursive report, this score
+      * will keep updating till "status" is marked
+      * as "done".
+      **/
+      "score": 80,
+      /**
+      * Size of page
+      **/
+     "size": 123123,
+      /**
+      * Loadtime in ms
+      **/
+     "loadtime": 123123,
+      /**
+      * Requests to render page
+      **/
+     "requests": 123,
+      /**
+      * Total number of occurrences of issues found
+      **/
+     "count": 4,
+      /**
+      * Count of critical found
+      **/
+     "criticals": 1,
+      /**
+      * Count of errors found
+      **/
+     "errors": 1,
+      /**
+      * Count of warnings found
+      **/
+     "warnings": 1,
+      /**
+      * Count of notices found
+      **/
+     "notices": 1,
+     /**
+     * Array of summarised tests that took place
+     **/
+     "tests": [
+     
+       {
+         "key": "network",
+         "category": "performance",
+         "count": 4,
+         "criticals": 1,
+         "errors": 1,
+         "warnings": 1,
+         "notices": 1,
+       }
+     
+     ]
+
+  }
 }
 ```
 
