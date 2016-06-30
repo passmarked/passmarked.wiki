@@ -312,8 +312,22 @@ Reports that run across a entire website emits the following event for any updat
     category:    "performance",
     page:        "<uid-of-page>",
     url:         "<url-of-page>",
+    display:     "<url|code>", // sets how to show the occurrence
     identifiers: [ "about", "found", "<html>" ],
-    tools:       [ 'urlopener' ]
+    tools:       [ 'urlopener' ],
+    code:        {
+      "start":   100,
+      "suject":  102,
+      "end":     103,
+      "text":   [
+    
+        "<html>",
+        "  <head>,
+        "    <title>test</title",
+        "    <meta name="description" content="">"
+        
+      ]
+    }
 
   }
 }
