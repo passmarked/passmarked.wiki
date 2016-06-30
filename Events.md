@@ -1,5 +1,25 @@
 [Passmarked](http://passmarked.com) sends realtime information about the current page/site being checked this allows dashboards to shown in realtime while testing pages and entire websites.
 
+# Subscribe
+
+To subscribe a key must be given to the websocket server with the reportuid.
+
+For example to subscribe to report uid **123123123** the key **report123123123** must be sent to the websocket server.
+
+The following is expected:
+
+```json
+{ "key": "report123123123" }
+```
+
+# Unsubscribe
+
+To unsubscribe from a key without closing the connection, the following can be sent:
+
+```json
+{ "action": "remove", "key": "report123123123" }
+```
+
 # Events per Type
 
 Depending on the type of report the events will vary to not clog up the pipes:
