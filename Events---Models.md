@@ -21,17 +21,103 @@ Single page reports check only a single page and differ a bit on the information
 * **issue** - Information about any rules that have been broken.
 * **occurrence** - Information about occurrence that was found with code blocks and detailed information on the location that a rule marked.
 
-# Recursive Reports
+# Events
+
+## Session
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
 ```
 {
-  "event": "session"
+  "event":      "session",
+  "session":    "<uid-of-session>",
+  "websiteid":  "<id-of-registered-website>",
+  "item":       {
+
+      /**
+      * Current status of the report
+      **/
+      "status": "busy|paused|done",
+      /**
+      * Result of the crawl
+      **/
+      "result": "error|credits|success",
+      /**
+      * Number of pages found so far till "status" is "done"
+      **/
+      "pendingPages": 123,,
+      /**
+      * Number of pages processed so far till "status" is "done"
+      **/
+      "finishedPages": 123,
+      /**
+      * Score of recursive report, this score
+      * will keep updating till "status" is marked
+      * as "done".
+      **/
+      "score": 80,
+      /**
+      * Amount downloaded through the entire session in bytes.
+      **/
+     "download": 123123,
+      /**
+      * Average size of a page in the session
+      **/
+     "size": 123123,
+      /**
+      * Biggest page found in bytes
+      **/
+     "biggest": 123123,
+      /**
+      * Smallest page in bytes
+      **/
+     "smallest": 123123,
+      /**
+      * Average loadtime for all the pages in ms
+      **/
+     "loadtime": 123123,
+      /**
+      * Page with the lowest loadtime found in ms
+      **/
+     "fastest": 123123,
+      /**
+      * Page with the most amount of loadtime in ms
+      **/
+     "slowest": 123123,
+      /**
+      * Average requests per page
+      **/
+     "requests": 123,
+      /**
+      * Average requests per page
+      **/
+     "avgrequests": 123,
+      /**
+      * Total number of occurrences of issues found
+      **/
+     "count": 4,
+      /**
+      * Count of critical found
+      **/
+     "criticals": 1,
+      /**
+      * Count of errors found
+      **/
+     "errors": 1,
+      /**
+      * Count of warnings found
+      **/
+     "warnings": 1,
+      /**
+      * Count of notices found
+      **/
+     "notices": 1
+
+  }
 }
 ```
 
-# Single Page Reports
+## Page
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
@@ -41,7 +127,7 @@ Reports that run across a entire website emits the following event for any updat
 }
 ```
 
-# Tests running on the platform
+## Test
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
@@ -51,7 +137,7 @@ Reports that run across a entire website emits the following event for any updat
 }
 ```
 
-# Issues
+## Issues
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
@@ -61,7 +147,7 @@ Reports that run across a entire website emits the following event for any updat
 }
 ```
 
-# Occurrences
+## Occurrences
 
 Reports that run across a entire website emits the following event for any updates on the global stats while checking the site.
 
