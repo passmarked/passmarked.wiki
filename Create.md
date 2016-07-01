@@ -2,7 +2,7 @@ Reports can be run, in realtime, on the [Passmarked](http://passmarked.com) plat
 
 * [Parameters](#parameters)
 * [Realtime Updates](#parameters)
-* [Starting a report](#samples) from the [API](#api), [Terminal](#terminal) or [NPM Module](#npm-module)
+* [Starting a report](#samples) from the [API](#curl), [Terminal](#terminal) or [NPM Module](#npm-module)
 
 # Parameters
 
