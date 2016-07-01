@@ -2,8 +2,7 @@ Reports can be run, in realtime, on the [Passmarked](http://passmarked.com) plat
 
 * [Parameters](#parameters)
 * [Realtime Updates](#parameters)
-* [Starting a single page report](#quick) from the [API](#quick), [Terminal](#quick) or [NPM Module](#quick)
-* [Starting a recursive report over a site](#quick) from the [API](#quick), [Terminal](#quick) or [NPM Module](#quick)
+* [Starting a report](#samples) from the [API](#api), [Terminal](#terminal) or [NPM Module](#npm-module)
 
 # Parameters
 
@@ -19,7 +18,7 @@ The `passmarked.create` takes a few parameters which can be used to control what
 
 ## Realtime / Websockets
 
-When running a single page report or a website-wide report, websockets are created for realtime updates. These websockets are connected to `ws://passmarked.com`, which provides live data.
+When running a single page report or a website-wide report, websockets are created for realtime updates. These websockets are connected to `ws://wss.passmarked.com`, which provides live data.
 
 We can't see a big problem with firewalls in this case, but thought it worth noting for the developer documentation.
 
