@@ -240,6 +240,7 @@ Reports that run across a entire website emits the following event for any updat
          "errors": 1,
          "warnings": 1,
          "notices": 1,
+         "score": 70.1
        }
      
      ]
