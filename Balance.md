@@ -63,7 +63,7 @@ which will output something like:
 var passmarked = require('passmarked');
 
 // create and run a report, waiting for it to finish
-passmarked. getBalance(token, function(err, balance) {
+passmarked.getBalance(token, function(err, balance) {
 
   console.error(err);
   console.dir(balance);
