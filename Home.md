@@ -44,10 +44,6 @@ Details to download a historical report from our datastore.
 
 Details on how to retrieve a list of registered websites that can be crawled by the configured token.
 
-### [whoami](https://github.com/passmarked/passmarked/wiki/whoami)
-
-Details on returning information of the user's profile
-
 ### [balance](https://github.com/passmarked/passmarked/wiki/balance)
 
 Returns the current balance of credits that the token has access to
