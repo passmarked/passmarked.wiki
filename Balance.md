@@ -1,8 +1,7 @@
 Running reports on [Passmarked](http://passmarked.com) requires credits, where 1 credit=1 page test. Users are awarded a set a of free credits every month when they signup. To increase this limit a plan must be purchased.
 
 * [Parameters](#parameters)
-* [Realtime Updates](#parameters)
-* [Starting a report](#samples) from the [API](#curl), [Terminal](#terminal) or [NPM Module](#npm-module)
+* [Retrieving current balance](#samples) from the [API](#curl), [Terminal](#terminal) or [NPM Module](#npm-module)
 
 # Parameters
 
