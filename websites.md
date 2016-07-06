@@ -25,15 +25,40 @@ https://passmarked.com/grant
 The response returned will contain the following:
 
 * status = [ok/error] indicating whether the request was a success.
-* item = JSON object with the balance information
+* items = List of websites registered to the token
 
 The "item" property returned will be the following:
 
 ```javascript
 {
-  "available": 100,
-  "used":      100,
-  "count":     200
+  id: 113,
+  label: "example.com",
+  secret: "<secret of website>",
+  domain: "example.com",
+  status: "available",
+  created: "2016-06-07T13:13:39.719Z",
+  lastupdated: "2016-07-06T11:46:56.065Z",
+  history: [
+    /** list of recent 5 recursive sessions **/
+    {
+      issues:    9,
+      pages:     1,
+      score:     78.42,
+      uid:       "<uid of the recursive report>",
+      timestamp: "2016-07-05T15:00:02.064Z"
+    }
+  ],
+  schedule: null,
+  crawl: {
+    uid: "2016073244c4ab026R",
+    pages: 1,
+    result: 10,
+    notices: 2,
+    warnings: 6,
+    errors: 1,
+    criticals: 0,
+    count: 9
+  }
 }
 ```
 
