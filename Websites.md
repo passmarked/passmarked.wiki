@@ -67,7 +67,7 @@ The "item" property returned will be the following:
 ### CURL
 
 ```bash
-curl -X POST --data "token=<token>" https://api.passmarked.com/v2/websites
+curl https://api.passmarked.com/v2/websites?token=<token>
 ```
 
 ### Terminal:
