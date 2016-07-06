@@ -4,12 +4,12 @@
 
 To subscribe a key must be given to the websocket server with the reportuid.
 
-For example to subscribe to report uid **123123123** the key **report123123123** must be sent to the websocket server.
+For example to subscribe to report uid **123123123** the key **report.123123123** must be sent to the websocket server.
 
 The following is expected:
 
 ```json
-{ "key": "report123123123" }
+{ "key": "report.123123123" }
 ```
 
 # Unsubscribe
@@ -17,7 +17,7 @@ The following is expected:
 To unsubscribe from a key without closing the connection, the following can be sent:
 
 ```json
-{ "action": "remove", "key": "report123123123" }
+{ "action": "remove", "key": "report.123123123" }
 ```
 
 # Listen to all recursive reports for a website
@@ -25,7 +25,7 @@ To unsubscribe from a key without closing the connection, the following can be s
 When new reports are run the current connection will not pick up the new report sessions, each website has a secret which can be used to listen for data:
 
 ```json
-{ "key": "website<secret>" }
+{ "key": "website.<secret>" }
 ```
 
 Which will provide only the **session** event to notify users of new reports that are running and provide navigation to them.
