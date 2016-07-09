@@ -305,23 +305,7 @@ Reports that run across a entire website emits the following event for any updat
       /**
       * Total number of occurrences of issues found
       **/
-     "count": 4,
-      /**
-      * Count of critical found
-      **/
-     "criticals": 1,
-      /**
-      * Count of errors found
-      **/
-     "errors": 1,
-      /**
-      * Count of warnings found
-      **/
-     "warnings": 1,
-      /**
-      * Count of notices found
-      **/
-     "notices": 1
+     "count": 4
 
   }
 }
